@@ -1,7 +1,9 @@
 # Capstone: Hospital Readmission Risk Analysis
 
-**Tools:** Python (pandas), PostgreSQL, Tableau Public
-**Dataset:** Diabetes 130-US Hospitals (101,766 raw encounters, 99,493 after cleaning)
+# Hospital Readmission Risk Analysis
+
+**Tools:** Python (pandas, seaborn), PostgreSQL, Tableau Public
+**Dataset:** [Diabetes 130-US Hospitals (UCI Machine Learning Repository)](https://www.kaggle.com/datasets/brandao/diabetes)
 
 ## The Business Problem
 Hospitals are financially penalized when patients are readmitted within 30 days. This project identifies which patient cohorts are at the highest risk, allowing administrators to target post-discharge care.
